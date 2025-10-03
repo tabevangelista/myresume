@@ -1,0 +1,308 @@
+body {
+    font-family:'Courier New', Courier, monospace;
+    background-color: rgb(229, 237, 239);
+}
+
+/* LANDING PAGE  */
+.title {
+    text-align: center;
+    color: rgb(97, 3, 97);
+    white-space: nowrap;
+    font-size: 45px;
+    letter-spacing: 2px;
+    margin: 0px;
+}
+
+.navbar {
+    text-align: center;
+    white-space: nowrap;
+    font-size: 20px;
+    margin-right: 200px;
+    margin-left: 10px;
+    word-spacing: 2px;
+    padding: 15px;
+}
+.nav {
+    list-style: none;
+    display: inline;
+    margin-left: 200px;
+    padding: 0px;
+}
+.middle{
+    height: 500px;
+    padding-top: 20px;
+    white-space: nowrap;
+    max-width: auto;
+    background-image: url("backgroundimage.png");
+    background-position: center;
+    font-size: 40px;
+}
+
+.quote {
+    white-space: nowrap;
+    font-size: 50px;
+    padding-top: 200px;
+    padding-left: 50px;
+    text-align: left;
+}
+
+.skill {
+    white-space: nowrap;
+    list-style: none;
+    display: inline;
+    font-size: 20px;
+    padding: 10px;
+    margin: 3px;
+}
+
+/* EVERY PAGE */
+
+.pagetitle {
+    text-align: center;
+    font-size: 60px;
+    margin: 4px;
+    padding-top: 3px;
+    padding-bottom: 10px;
+    color: rgb(97, 3, 97);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    white-space: nowrap;
+}
+
+.ribbon {
+    background-color: white;
+    height: 180px;
+    max-width: auto;
+    background-image: url(bottompic.png);
+    
+}
+
+/* ABOUT ME PAGE */
+img {
+    margin: 10px;
+    padding-left: 30px;
+    height: 300px;
+    border-radius: 10%;
+}
+
+.slogan {
+    font-size: 35px;
+    padding-left: 430px;
+    margin: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    white-space: nowrap;
+
+}
+
+.para {
+    min-width: 300px;
+}
+
+.intro {
+    padding-bottom: 10px;
+    padding-left: 370px;
+    font-size: 35px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family:'Times New Roman', Times, serif;
+    white-space: nowrap;
+}
+
+.descrip {
+    padding-left: 370px;
+    padding-bottom: 30px;
+    margin-top: 2px;
+    margin-bottom: 0px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height:40px;
+}
+
+.school {
+    padding-left: 40px;
+    margin: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* EXPERIENCE PAGE */
+
+.jobs {
+    padding-top: 10px;
+    max-height: auto;
+    max-width: auto;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.jc {
+    background-color: rgba(119, 165, 221, 0.206);
+    width: 1454px;
+    height: auto;
+}
+
+.gssc {
+    background-color: rgba(180, 203, 232, 0.206);
+    width: 1454px;
+    height: auto;
+}
+
+.omc {
+    background-color: rgba(119, 165, 221, 0.206);
+    width: 1454px;
+    height: auto;
+}
+
+.cmmc {
+    background-color: rgba(180, 203, 232, 0.206);
+    width: 1454px;
+    height: auto;
+
+}
+
+.jobname {
+    margin: 0px;
+    font-size: 30px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+}
+
+.jobtitle {
+    margin-top: 5px;
+    font-size: 20px;
+    padding: 0px;
+}
+
+.jobdesc {
+    padding-bottom: 10px;
+    font-size: 20px;
+    margin: 0px;
+    line-height: 30px;
+}
+
+/* CERTIFICATIONS PAGE */
+
+.certs {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    text-align: center;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.exp {
+    font-size: 25px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 12px;
+}
+
+/* CONTACT ME PAGE  */
+
+.sentence {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin: 10px;
+    padding-left: 10px;
+}
+
+.more {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+    padding-left: 13px;
+}
+
+form {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 25px;
+}
+
+.names {
+    height: 30px;
+    width: 400px;
+}
+.message {
+    width: 400px;
+    margin-left: 13px;
+    text-align: left;
+    vertical-align: left;
+    padding: 20px;
+}
+
+/* .ribbon {
+    position: fixed;
+    background-image: url(bottompic.png);
+    margin-top: 10px;
+    margin-left: 30px;
+    height: 500px;
+    max-width: 900px;
+    font-family:'Times New Roman', Times, serif;
+} */
+
+/* .name {
+    font-size: 30px;
+    text-align: center;
+    line-height: 0px;
+    margin: 10px;
+
+} */
+
+/* .box {
+    text-align: left;
+    max-height: auto;
+    margin-left: 500px;
+    margin-bottom: 500px;
+    margin-right: 400px;
+    text-align: left;
+    font-family:'Times New Roman', Times, serif;
+    line-height: 50px;
+} */
+ /* .box {
+    height: 900px;
+    position: fixed;
+ }
+
+.aboutme {
+    font-size: 45px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+p {
+    font-size: 22px;
+}
+
+.first {
+    font-size: 40px;
+}
+
+.quote{
+    font-size: 20px;
+    text-align: center;
+}
+
+.para {
+    opacity: 70%;
+    width: 350px;
+    margin-left: 50px;    
+
+}
+.paragraph {
+    font-size: 20px;
+    text-align: center;
+    background-color: white;
+
+/* } */
+
+/* .bottombg {
+    background-image: url(bottompic.png);
+    height: 800px;
+    max-width: auto;
+    background-color: black;
+    object-fit:cover;
+} */
+
+/* .jobs {
+    line-height: 0px;
+    margin-left: 3px;
+}
+
+.resume {
+    line-height: 30px;
+} */
